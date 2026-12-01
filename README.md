@@ -1,3 +1,4 @@
 # tugasuts
 
-A new Flutter project.
+Rivaldi Alfiansyah
+TIF RM 24B
